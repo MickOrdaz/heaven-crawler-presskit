@@ -10,15 +10,12 @@
 const PRESSKIT_DATA = {
   // --- FACTSHEET ---
   factsheet: {
-    developer: "Your Studio Name",
-    developerLink: "https://yourstudio.com",
-    basedIn: "City, Country",
+    developer: "Carbon Machina",
+    developerLink: "https://www.carbonmachina.com",
+    basedIn: "México",
     releaseDate: "TBA / Coming Soon",
     platforms: [
       "PC / Steam",
-      "Nintendo Switch",
-      "PlayStation 5",
-      "Xbox Series X/S"
     ],
     website: "https://heavencrawler.com",
     regularPrice: "$19.99 USD",
@@ -67,8 +64,8 @@ const PRESSKIT_DATA = {
   // You can use YouTube video IDs (the part after v= in the URL, e.g., "dQw4w9WgXcQ")
   videos: [
     {
-      title: "Official Announcement Trailer",
-      youtubeId: "dQw4w9WgXcQ" // Replace with your YouTube video ID
+      title: "Kickstarter Announcement Trailer",
+      youtubeId: "https://youtu.be/_GxUC5dlLF4" // Replace with your YouTube video ID
     },
     {
       title: "Early Alpha Gameplay Showcase",
